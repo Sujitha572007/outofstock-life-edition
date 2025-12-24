@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OutOfStock : Life Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">🛒 OutOfStock : Life Edition</div>
+  <div class="header-actions">
+    <button class="reviews-btn" onclick="toggleReviews()">💬 Customer Reviews</button>
+    <div class="cart-btn" onclick="toggleCart()">🛍️ <span id="cartCount">0</span></div>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>Because money can’t buy happiness… <span>but we try</span></h1>
+  <p>Delivering confidence, laziness & fake motivation since 2 minutes ago.</p>
+  <button onclick="scrollToProducts()">Shop Your Personality</button>
+</section>
+
+<section class="products" id="products">
+
+  <div class="card">
+    <h3>💨 Air (Premium)</h3>
+    <p class="price">₹999</p>
+    <p class="desc">Fresh air. Slightly used.</p>
+    <button onclick="addToCart('Air (Premium)',999)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <h3>😎 Attitude</h3>
+    <p class="price">₹499</p>
+    <p class="desc">For people who say “I’m fine” aggressively.</p>
+    <button onclick="addToCart('Attitude',499)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <h3>💪 Confidence</h3>
+    <p class="price">₹799</p>
+    <p class="desc">Works only in mirror.</p>
+    <button onclick="addToCart('Confidence',799)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <h3>😴 Laziness</h3>
+    <p class="price">₹0</p>
+    <p class="desc">Already installed.</p>
+    <button onclick="addToCart('Laziness',0)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <h3>🔥 Motivation</h3>
+    <p class="price">₹1</p>
+    <p class="desc">Available only at 2 AM.</p>
+    <button onclick="addToCart('Motivation',1)">Add to Cart</button>
+  </div>
+
+</section>
+
+<!-- CART -->
+<div class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h2>Your Cart 🛒</h2>
+    <button class="close-cart" onclick="toggleCart()">✖</button>
+  </div>
+
+  <div id="cartItems"></div>
+
+  <div id="cartMoodBox">
+    Cart is empty. Like your motivation.
+  </div>
+
+  <h3 class="total">Total: ₹<span id="totalAmount">0</span></h3>
+
+  <button class="buy-btn" onclick="checkout()">Proceed to Buy</button>
+</div>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+  <div class="popup-box">
+    <h2 id="popupTitle"></h2>
+    <p id="popupText"></p>
+    <button onclick="closePopup()">OK 😭</button>
+  </div>
+</div>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviewsSection">
+  <h2>⭐ Customer Reviews</h2>
+
+  <div class="review"><span>⭐⭐⭐⭐⭐ broke_af_23</span><p>Bought confidence. Still scared to order food.</p></div>
+  <div class="review"><span>⭐⭐ gym_tomorrow</span><p>Motivation arrived at 2 AM. Slept instead.</p></div>
+  <div class="review"><span>⭐⭐⭐⭐⭐ delulu_is_solulu</span><p>Would waste time again.</p></div>
+  <div class="review"><span>⭐⭐⭐⭐⭐ someone’s mom</span><p>Why are you wasting time on this website? Go study.</p></div>
+</section>
+
+<footer id="selfAwareFooter">
+  Built instead of doing assignments.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
